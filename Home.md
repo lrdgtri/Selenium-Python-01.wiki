@@ -1,7 +1,7 @@
 # Create Repository
 Modification of procedure [here](https://github.com/new).
 ## Preliminary
-1. generate token
+1. [Generate a token for HTTPS and command line](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line)
 1. `git --version`
 1. `pwd`, `ls -a` to show hidden folders
 ## Setup
