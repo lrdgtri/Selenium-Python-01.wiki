@@ -1,5 +1,5 @@
 # Create Repository
-Modification of procedure at link TBD
+Modification of procedure [here](https://github.com/new).
 ## Preliminary
 1. generate token
 1. `git --version`
